@@ -1,0 +1,44 @@
+{
+  "config": "noisy_camera_naive",
+  "runs": 100,
+  "x_land_true": 82.909,
+  "x_land_no_drag": 124.738,
+  "rmse_raw": [
+    1.05287,
+    0.18974
+  ],
+  "rmse_poly": [
+    0.37332,
+    0.08974
+  ],
+  "rmse_kf": [
+    0.40062,
+    0.13562
+  ],
+  "rmse_rts": [
+    0.21154,
+    0.10068
+  ],
+  "k": [
+    0.00602,
+    0.00016
+  ],
+  "k_se_mean": 0.000117,
+  "k_cover95": 0.87,
+  "chi2_red_mean": 2.289,
+  "k_early": [
+    0.00591,
+    0.00125
+  ],
+  "land_err": [
+    0.34408,
+    3.02899
+  ],
+  "land_err_no_drag": [
+    17.06066,
+    1.13161
+  ],
+  "fits_failed": 0,
+  "q_median": 5.62341325190349,
+  "gated_per_run": 0.0
+}

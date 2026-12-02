@@ -1,0 +1,29 @@
+# worse tracker: more noise, 5% dropped frames, 2% outliers
+# robust settings: innovation gate + soft_l1 loss
+name: noisy_camera
+
+physics:
+  k: 0.006
+  g: 9.81
+
+launch:
+  speed: 35.0
+  angle_deg: 40.0
+  height: 1.5
+
+camera:
+  fps: 60
+  sigma: 0.5
+  dropout: 0.05
+  outlier_frac: 0.02
+  outlier_scale: 8.0   # outlier spread, in units of sigma
+
+analysis:
+  poly_window: 21
+  early_s: 1.5
+  gate: 13.8           # chi2(2) at 99.9%
+  loss: soft_l1
+
+mc:
+  runs: 100
+  seed0: 1

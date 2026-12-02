@@ -1,0 +1,28 @@
+# clean camera, baseline case
+name: baseball
+
+physics:
+  k: 0.006        # 1/m, ~baseball (rho 1.2, Cd 0.35, d 73 mm, m 145 g)
+  g: 9.81
+
+launch:
+  speed: 35.0     # m/s
+  angle_deg: 40.0
+  height: 1.5     # m
+
+camera:
+  fps: 60
+  sigma: 0.3      # m per axis
+  dropout: 0.0
+  outlier_frac: 0.0
+  outlier_scale: 0.0
+
+analysis:
+  poly_window: 21     # samples
+  early_s: 1.5        # data used for landing prediction
+  gate: null          # chi2 (2 dof) innovation gate, null = off
+  loss: linear
+
+mc:
+  runs: 100
+  seed0: 1

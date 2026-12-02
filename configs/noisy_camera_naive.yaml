@@ -1,0 +1,28 @@
+# same data as noisy_camera, no gate and plain least squares (ablation)
+name: noisy_camera_naive
+
+physics:
+  k: 0.006
+  g: 9.81
+
+launch:
+  speed: 35.0
+  angle_deg: 40.0
+  height: 1.5
+
+camera:
+  fps: 60
+  sigma: 0.5
+  dropout: 0.05
+  outlier_frac: 0.02
+  outlier_scale: 8.0
+
+analysis:
+  poly_window: 21
+  early_s: 1.5
+  gate: null
+  loss: linear
+
+mc:
+  runs: 100
+  seed0: 1
