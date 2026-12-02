@@ -1,0 +1,2 @@
+# keep notebook outputs out of the language stats
+*.ipynb linguist-detectable=false
